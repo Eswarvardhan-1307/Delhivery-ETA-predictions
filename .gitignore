@@ -1,0 +1,42 @@
+# Data files (do not commit raw datasets)
+data/*.csv
+data/*.parquet
+
+# Processed storage (auto-generated)
+storage/processed/*.parquet
+storage/processed/*.pkl
+storage/results/
+
+# Model artifacts (large binary files)
+artifacts/**/*.pth
+artifacts/**/*.pt
+artifacts/**/*.pkl
+artifacts/**/*.json
+artifacts/**/*.npy
+
+# Python runtime
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment configurations
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS specific
+.DS_Store
+Thumbs.db
